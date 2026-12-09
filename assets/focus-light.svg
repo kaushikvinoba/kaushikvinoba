@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="290" viewBox="0 0 1248 290" role="img" aria-label="Build for people. Learn by shipping. Build together.">
+<style>
+  .rise { animation: rise .9s cubic-bezier(.16,1,.3,1) backwards; }
+  .fade { animation: fade .8s ease-out backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.8s ease-out infinite 1.6s; opacity:0; }
+  @keyframes rise { from { opacity:0; transform: translateY(10px); } }
+  @keyframes fade { from { opacity:0; } }
+  @keyframes pulse { 0% { opacity:.7; transform: scale(1); } 100% { opacity:0; transform: scale(4.2); } }
+  @media (prefers-reduced-motion: reduce) { .rise,.fade { animation:none; opacity:1; } .pulse { animation:none; } }
+</style>
+<g font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"><g class="rise" style="animation-delay:0.15s">
+  <rect x="28" y="20" width="384" height="250" rx="18" fill="#FFFFFF" stroke="#0B0F19" stroke-opacity="0.14"/>
+  <text x="60" y="78" font-size="15" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="2" fill="#E11D2E">01</text>
+  <text x="60" y="124" font-size="30" font-weight="700" letter-spacing="-.5" fill="#0B0F19">Build for people</text>
+  <text x="60" y="168" font-size="18" fill="#4B5263">Make tools that save someone</text><text x="60" y="196" font-size="18" fill="#4B5263">real time: a teacher, a student,</text><text x="60" y="224" font-size="18" fill="#4B5263">a small team.</text>
+</g><g class="rise" style="animation-delay:0.33s">
+  <rect x="436" y="20" width="384" height="250" rx="18" fill="#FFFFFF" stroke="#0B0F19" stroke-opacity="0.14"/>
+  <text x="468" y="78" font-size="15" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="2" fill="#E11D2E">02</text>
+  <text x="468" y="124" font-size="30" font-weight="700" letter-spacing="-.5" fill="#0B0F19">Learn by shipping</text>
+  <text x="468" y="168" font-size="18" fill="#4B5263">From Arduino circuits to web</text><text x="468" y="196" font-size="18" fill="#4B5263">apps, I learn fastest by</text><text x="468" y="224" font-size="18" fill="#4B5263">building and testing for real.</text>
+</g><g class="rise" style="animation-delay:0.51s">
+  <rect x="844" y="20" width="384" height="250" rx="18" fill="#FFFFFF" stroke="#0B0F19" stroke-opacity="0.14"/>
+  <text x="876" y="78" font-size="15" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="2" fill="#E11D2E">03</text>
+  <text x="876" y="124" font-size="30" font-weight="700" letter-spacing="-.5" fill="#0B0F19">Build together</text>
+  <text x="876" y="168" font-size="18" fill="#4B5263">Good work is a team effort.</text><text x="876" y="196" font-size="18" fill="#4B5263">Share what I learn and help</text><text x="876" y="224" font-size="18" fill="#4B5263">others build too.</text>
+</g></g>
+</svg>

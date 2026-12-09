@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1248" height="170" viewBox="0 0 1248 170" role="img" aria-label="The best way to learn something is to build it for someone who needs it.">
+<style>
+  .rise { animation: rise .9s cubic-bezier(.16,1,.3,1) backwards; }
+  .fade { animation: fade .8s ease-out backwards; }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.8s ease-out infinite 1.6s; opacity:0; }
+  @keyframes rise { from { opacity:0; transform: translateY(10px); } }
+  @keyframes fade { from { opacity:0; } }
+  @keyframes pulse { 0% { opacity:.7; transform: scale(1); } 100% { opacity:0; transform: scale(4.2); } }
+  @media (prefers-reduced-motion: reduce) { .rise,.fade { animation:none; opacity:1; } .pulse { animation:none; } }
+</style>
+<g class="rise" font-family="-apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <rect width="1248" height="170" rx="18" fill="#0B0F19" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="56" y="86" font-size="64" font-weight="800" fill="#E11D2E">“</text>
+  <text x="120" y="78" font-size="26" font-weight="600" fill="#F5F5F2">The best way to learn something</text><text x="120" y="114" font-size="26" font-weight="600" fill="#F5F5F2">is to build it for someone who needs it.</text>
+  <text x="1188" y="142" text-anchor="end" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="3" fill="#AEB4C2">KAUSHIK</text>
+</g>
+</svg>
