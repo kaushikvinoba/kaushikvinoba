@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Kaushik Vinoba. CSE student at Vel Tech, building Horvans, NASA Space Apps 2026." width="100%">
+  <img src="assets/banner-light.svg" alt="Kaushik Vinoba. Founder at Horvans. CSE student at Vel Tech. NASA Space Apps 2026." width="100%">
 </picture>
 
 <p align="center"><i>I learn by building things people actually use.</i></p>
@@ -12,7 +12,7 @@
 
 ### &nbsp;A little about me
 
-I'm a Computer Science student at Vel Tech Rangarajan Dr. Sagunthala R&D Institute, Chennai, and part of the team at Horvans.
+I'm the founder of Horvans, and a Computer Science student at Vel Tech Rangarajan Dr. Sagunthala R&D Institute, Chennai.
 
 Most of what I know, I learned by making something work: a web app that a coaching centre can run on, an Arduino circuit that warns when something gets too close, a dashboard that turns raw readings into something you can see.
 
@@ -52,5 +52,5 @@ Coaching centres still juggle registers, spreadsheets and WhatsApp groups to run
     </picture>
   </a>
   <br>
-  <sub>Building with <a href="https://horvans.com">Horvans</a> &nbsp;&middot;&nbsp; <a href="mailto:kaushikvinoba.007@gmail.com">kaushikvinoba.007@gmail.com</a></sub>
+  <sub>Founder at <a href="https://horvans.com">Horvans</a> &nbsp;&middot;&nbsp; <a href="mailto:kaushikvinoba.007@gmail.com">kaushikvinoba.007@gmail.com</a></sub>
 </p>
