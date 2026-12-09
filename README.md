@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Kaushik Vinoba. Co-founder at Horvans. CSE student at Vel Tech. NASA Space Apps 2026." width="100%">
+  <img src="assets/banner-light.svg" alt="Kaushik Vinoba. Co-founder/Head of Operations at Horvans. CSE student at Vel Tech." width="100%">
 </picture>
 
 <p align="center"><i>I learn by building things people actually use.</i></p>
